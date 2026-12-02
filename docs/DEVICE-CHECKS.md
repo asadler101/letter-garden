@@ -42,3 +42,10 @@ NOT RUN on actual iPad: compare Automatic / Device voice / Original recordings u
 ## Break-time follow-up (LG-31–LG-34)
 
 See [BREAK-CHECKS.md](BREAK-CHECKS.md) for the November 19 automated and limited silent-browser evidence, physical-device NOT RUN rows, and break interruption/backup/adult-access checklist. LG-31–LG-33 are implemented locally; LG-34 remains open for actual iPhone/iPad/laptop, listening, accessibility and willing-family checks. Earlier test/WAV counts in this record describe their dated snapshots.
+
+
+## December 1 child usability follow-up
+
+PASS — limited silent desktop viewport check at measured 1024×650: primary home/letter-menu play choices, matching answers, quantity activity and the full completed-garden actions/gifts fit. Matching answers remain large (about 231×117); no learning or reward behavior changed and 166 automated regressions pass. Home extras remain below primary play; optional collections/settings may scroll.
+
+NOT RUN — real iPad Safari with browser bars visible, portrait, larger text, selected buddy/active mission and maximum ten-object groups on each device size, touch accuracy, listening and observing whether a three-year-old recognizes the new Play/Play again/Home picture cues. The browser's later portrait/phone override calls left the measured viewport unchanged, so those calls are not counted as layout verification. Verify actual dimensions and controls after correct answers as well as at round start.

@@ -148,3 +148,80 @@ dialog{max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow-y:a
 #break-editor input[type="checkbox"]{width:24px;min-height:24px;vertical-align:middle;margin-right:8px}#break-editor fieldset{min-width:0;border:1px solid var(--line);border-radius:12px;padding:12px}#break-editor fieldset label{display:inline-flex;align-items:center;min-height:44px;margin:4px 12px 4px 0}#break-list p,#break-preview{overflow-wrap:anywhere}#break-list>div{border-bottom:1px solid var(--line);padding:10px 0}#break-editor{margin-top:16px}
 
 .break-screen{max-width:720px;margin:3rem auto;text-align:center;padding:2rem 1rem}.break-picture{font-size:5rem}.break-screen input{display:block;max-width:220px;margin:1rem auto}.break-screen .next-button{min-height:64px}.break-screen p{overflow-wrap:anywhere}
+
+/* Picture-first play puts the next action before optional garden extras. */
+.child-welcome{text-align:center;margin:10px auto 18px}.child-welcome .eyebrow{justify-content:center}
+.child-welcome h1,.child-menu-header h1{font:600 clamp(30px,4vw,42px) var(--round);margin:8px 0}
+.child-welcome p{margin:6px 0;color:var(--green);font-size:19px}.child-menu-header{margin:4px auto 18px;text-align:center}
+.child-menu-header>.back{display:block}.child-menu-header .play-sub{margin:6px}
+.tap-play{display:inline-flex;align-items:center;justify-content:center;gap:10px;align-self:flex-start;margin-top:16px;border-radius:24px;padding:10px 18px;background:var(--green);color:white;font:600 19px var(--round);min-height:48px}
+.subject-grid .game-card,.game-grid .game-card{border-width:3px;border-bottom-width:7px}
+.home-extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0 12px;align-items:stretch}
+.home-extras .buddy-home,.home-extras .visitor-surprise,.home-extras>button{margin:0;width:100%;min-width:0}
+.home-extras .buddy-home{flex-direction:column;text-align:center;padding:14px}.home-extras .buddy-home h2{font-size:20px}
+.home-extras .buddy-home p,.home-extras .my-garden-door>span:last-child{display:none}
+.home-extras .my-garden-door{padding:14px;gap:4px}.home-extras .visitor-gift{font-size:36px}
+.home-rewards{display:flex;gap:14px;flex-wrap:wrap}.home-rewards>.visitor-surprise{flex:1;min-width:220px;margin:8px 0;padding:14px}
+.next-button{display:inline-flex;justify-content:center;align-items:center;gap:12px;font-size:20px;border-bottom:5px solid #2b4d30;box-shadow:0 3px 0 #d1dbc4}
+.next-button[hidden]{display:none}#next::after,#name-next::after{content:'▶';font-size:24px}
+.reward-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:16px 0}
+.reward-actions .next-button,.reward-actions .rest-button{min-height:64px;font-size:20px;padding:12px 24px}
+.reward-actions button>span{font-size:32px}.mission-stage #mission-continue{max-width:440px;min-height:72px;font-size:25px}
+.mission-stage #mission-continue span{float:none;margin-right:12px;font-size:32px}
+.quantity-puzzle{display:grid;grid-template-columns:1fr;gap:12px}.quantity-group{min-width:0}
+body:has(.learning-round) footer,body:has(.celebration) footer{display:none}
+@media(max-width:600px){
+ .home-extras{grid-template-columns:1fr 1fr}.home-extras .buddy-home{grid-column:1/-1}
+ .tap-play{padding:6px 14px;margin-top:8px;min-height:44px;font-size:17px}
+ .game-card:has(.tap-play){padding-bottom:16px}.subject-grid .game-card:has(.tap-play){min-height:180px}
+}
+@media(min-width:700px) and (max-height:1000px){
+ body:has(.child-welcome) .topbar,body:has(.child-menu-header) .topbar,body:has(.learning-round) .topbar,body:has(.celebration) .topbar{padding-top:10px;padding-bottom:10px}
+ body:has(.child-welcome) main,body:has(.child-menu-header) main,body:has(.learning-round) main,body:has(.celebration) main{padding-top:0;padding-bottom:8px}
+ .child-welcome{margin:0 auto 12px}.child-welcome .eyebrow{display:none}.choose-heading{margin:10px 0}
+ .child-menu-header{margin:0 auto 12px}.child-menu-header h1{font-size:32px}
+ .game-grid .game-card,.subject-grid .game-card{min-height:190px;padding:18px}
+ .game-grid .card-top,.subject-grid .card-top{margin-bottom:10px}.game-grid .card-label{display:none}
+ .garden-strip{margin-top:14px;padding:12px 18px}.home-extras{margin-top:16px}
+ .play-nav{margin:0 0 4px}.learning-round h1{font-size:28px;margin:4px 0}
+ .learning-round>.eyebrow,.learning-round>.play-sub{display:none}
+ .learning-round .learning-buddy{min-height:32px;margin:4px auto}.learning-round .learning-buddy-picture{font-size:28px}
+ .learning-round .listen-button{min-height:48px;margin:6px auto 12px;padding:9px 22px}
+ .learning-round .letter-choice{height:clamp(100px,18dvh,150px);font-size:clamp(70px,13dvh,105px)}
+ .learning-round .choices{margin-bottom:8px;gap:14px}.learning-round .feedback{font-size:21px;min-height:32px;margin:6px 0}
+ .learning-round .round-garden{margin:6px auto 0;min-height:32px;gap:8px}
+ .learning-round .next-button{min-height:56px;padding:10px 24px}
+ .learning-round .count-objects{gap:10px;margin:8px auto}
+ .learning-round .count-object{width:100%;min-width:0;min-height:68px;height:76px;font-size:38px}
+ .quantity-puzzle{grid-template-columns:1fr 1fr;align-items:center;gap:24px}
+ .quantity-puzzle .count-objects{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .quantity-puzzle .choices{width:100%;gap:10px}
+ .quantity-puzzle .letter-choice{height:120px;font-size:76px}
+ .name-play .name-positions{margin:8px auto;gap:6px}.name-play .name-position{font-size:36px}
+ .name-play .target-letter{height:94px;width:92px;font-size:76px;margin:6px auto}
+ .name-play>p{margin:6px 0}
+ .mission-progress{margin:6px auto;padding:6px 12px}.mission-markers{font-size:26px;margin:4px}
+ .celebration h1{font-size:32px;margin:6px 0}.celebration .play-sub{margin:4px 0}
+ .celebration .flower-patch{height:140px;min-height:0;margin:8px auto}
+ .celebration .garden-flower{transform:scale(.7);transform-origin:bottom}
+ .celebration .reward-message,.celebration .reward-total{margin:6px 0}
+ .celebration>.visitor-surprise{display:inline-flex;width:calc(50% - 12px);max-width:330px;vertical-align:top;min-height:100px;margin:8px 4px;padding:12px;gap:4px}
+ .celebration .visitor-gift{font-size:32px}.celebration .visitor-surprise strong{font-size:19px}
+ .celebration .visitor-picture{font-size:90px;line-height:1.1;margin:8px auto}
+}
+
+@media(min-width:700px) and (max-height:1000px){
+ .learning-round .choices{width:min(100%,720px)}
+ .learning-round .target-letter{width:110px;height:115px;font-size:90px;margin:10px auto}
+ .quantity-puzzle .choices{width:100%}
+ .celebration>.eyebrow{display:none}
+ .celebration .flower-patch{height:120px;margin:4px auto}
+ .celebration .reward-message{font-size:22px}
+ .celebration .reward-actions{flex-direction:row;max-width:none;width:100%;margin:10px 0}
+}
+@media(min-width:700px) and (max-height:1000px) and (orientation:landscape){
+ .matching-play{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .matching-play>.target-letter{width:92px;height:94px;font-size:76px;justify-self:end;margin-right:24px}
+ .matching-play>.listen-button{justify-self:start;margin-left:0}
+ .matching-play>.learning-buddy{justify-self:start;margin-left:0}
+}
